@@ -17,10 +17,11 @@
 
 ### 开源协作记录
 
-**[Hugging Face · Sentence Transformers](https://github.com/huggingface/sentence-transformers) · 1 个 PR 已合并**
+**[Hugging Face · Sentence Transformers](https://github.com/huggingface/sentence-transformers) · 2 个 PR 已合并**
 
 | 方向 | 协作内容 | PR |
 | :--- | :--- | :--- |
+| **Qdrant 稀疏检索** | 为单篇文档的一维稀疏向量补齐批次维度，修复 Qdrant 构建索引时的数组越界错误，并补充回归测试。 | [#4662 ↗](https://github.com/huggingface/sentence-transformers/pull/4662) |
 | **稀疏向量转换** | 在 PyTorch 稀疏张量导出为 SciPy COO 矩阵时，将 FP16 数值提升为 FP32，解决类型不兼容问题，并补充回归测试。 | [#4663 ↗](https://github.com/huggingface/sentence-transformers/pull/4663) |
 
 **[Tenuo](https://github.com/tenuo-ai/tenuo) · 3 个 PR 已合并**
@@ -35,5 +36,4 @@
 
 | 项目 | 提交内容 | PR |
 | :--- | :--- | :--- |
-| **Sentence Transformers** | 为单篇文档的一维稀疏向量补齐批次维度，修复 Qdrant 建索引时的数组越界错误。 | [#4662 ↗](https://github.com/huggingface/sentence-transformers/pull/4662) |
 | **Qdrant Client** | 在迁移前检查集合名与目标端别名是否冲突，避免重名导致数据只迁移了一部分。 | [#1822 ↗](https://github.com/qdrant/qdrant-client/pull/1822) |
