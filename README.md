@@ -17,10 +17,11 @@
 
 ### 开源协作记录
 
-**[Hugging Face · Sentence Transformers](https://github.com/huggingface/sentence-transformers) · 2 个 PR 已合并**
+**[Hugging Face · Sentence Transformers](https://github.com/huggingface/sentence-transformers) · 3 个 PR 已合并**
 
 | 方向 | 协作内容 | PR |
 | :--- | :--- | :--- |
+| **困难负样本挖掘** | 跳过填充项，减少 CrossEncoder 重排序时的冗余计算。在[维护者的复现实验](https://github.com/huggingface/sentence-transformers/pull/4679#issuecomment-7945386882)中，评分样本对从 416 对降至 128 对，24 个三元组的评分均保持一致。 | [#4679 ↗](https://github.com/huggingface/sentence-transformers/pull/4679) |
 | **Qdrant 稀疏检索** | 为单篇文档的一维稀疏向量补齐批次维度，修复 Qdrant 构建索引时的数组越界错误，并补充回归测试。 | [#4662 ↗](https://github.com/huggingface/sentence-transformers/pull/4662) |
 | **稀疏向量转换** | 在 PyTorch 稀疏张量导出为 SciPy COO 矩阵时，将 FP16 数值提升为 FP32，解决类型不兼容问题，并补充回归测试。 | [#4663 ↗](https://github.com/huggingface/sentence-transformers/pull/4663) |
 
